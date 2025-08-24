@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+  background: grey;
+  padding: 0.5rem 1rem;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.header__nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+
+.header__link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.header__link:hover {
+  text-decoration: underline;
+}
+
+/* --- ICONOS --- */
+.libro {
+  width: 40px;
+  margin-left: 300px;
+  
+}
+
+.compra,
+.inicio {
+  width: 25px;
+  cursor: pointer;
+}
+
+.banner{
+  justify-content: first baseline;
+  display: flex;
+  height: 30rem;
+  background-image: url(Imangenes/Banner.jpg);
+  align-items:flex-end;
+}
+
+.flechaizquierda{
+  background-image: url(Imangenes/flecha.png);
+  border-radius: 50%;
+  position: left;
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  background-size: contain;
+}
+
+.biblioteca{
+  display: flex; /* el div biblioteca le coloco display flex para que todo quede horizontal*/
+  align-items: center;
+}
+.libro1,.libro2, .libro3,.libro4{
+  justify-content: center;
+  margin-top: 70px;
+  margin: 100px;
+
+  
+}
+
+
+.imagenlibro1, .imagenlibro2,.imagenlibro3, .imagenlibro4{
+  height: 20rem;
+  width: 15rem;
+}
